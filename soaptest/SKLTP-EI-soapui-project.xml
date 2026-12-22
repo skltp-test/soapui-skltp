@@ -305,7 +305,7 @@
          <urn1:engagementTransaction>
             <urn2:deleteFlag>false</urn2:deleteFlag>
             <urn2:engagement>
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>
                <urn2:categorization>vko</urn2:categorization>
                <urn2:logicalAddress>SKLTP-MOCK01</urn2:logicalAddress>
@@ -318,7 +318,7 @@
          <urn1:engagementTransaction>
             <urn2:deleteFlag>false</urn2:deleteFlag>
             <urn2:engagement>
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>
                <urn2:categorization>vko</urn2:categorization>
                <urn2:logicalAddress>SKLTP-MOCK02</urn2:logicalAddress>
@@ -339,7 +339,7 @@
          <urn1:engagementTransaction>
             <urn2:deleteFlag>false</urn2:deleteFlag>
             <urn2:engagement>
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>
                <urn2:categorization>vko</urn2:categorization>
                <urn2:logicalAddress>SKLTP-MOCK01</urn2:logicalAddress>
@@ -352,7 +352,7 @@
          <urn1:engagementTransaction>
             <urn2:deleteFlag>false</urn2:deleteFlag>
             <urn2:engagement>
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>
                <urn2:categorization>vko</urn2:categorization>
                <urn2:logicalAddress>SKLTP-MOCK02</urn2:logicalAddress>
@@ -606,7 +606,7 @@
          <urn1:engagementTransaction>\r
             <urn2:deleteFlag>false</urn2:deleteFlag>\r
             <urn2:engagement>\r
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>\r
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>\r
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>\r
                <urn2:categorization>vko</urn2:categorization>\r
                <urn2:logicalAddress>SKLTP-MOCK01</urn2:logicalAddress>\r
@@ -620,7 +620,7 @@
          <urn1:engagementTransaction>
             <urn2:deleteFlag>false</urn2:deleteFlag>
             <urn2:engagement>
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>
                <urn2:categorization>vko</urn2:categorization>
                <urn2:logicalAddress>SKLTP-MOCK04</urn2:logicalAddress>
@@ -642,7 +642,7 @@
          <urn1:engagementTransaction>\r
             <urn2:deleteFlag>false</urn2:deleteFlag>\r
             <urn2:engagement>\r
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>\r
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>\r
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>\r
                <urn2:categorization>vko</urn2:categorization>\r
                <urn2:logicalAddress>SKLTP-MOCK01</urn2:logicalAddress>\r
@@ -656,7 +656,7 @@
          <urn1:engagementTransaction>
             <urn2:deleteFlag>false</urn2:deleteFlag>
             <urn2:engagement>
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>
                <urn2:categorization>vko</urn2:categorization>
                <urn2:logicalAddress>SKLTP-MOCK05</urn2:logicalAddress>
@@ -932,7 +932,7 @@
    </soapenv:Header>\r
    <soapenv:Body>\r
       <urn1:FindContent>\r
-         <urn1:registeredResidentIdentification>196711222940</urn1:registeredResidentIdentification>\r
+         <urn1:registeredResidentIdentification>193212117075</urn1:registeredResidentIdentification>\r
          <urn1:serviceDomain>riv:clinicalprocess:logistics:logistics</urn1:serviceDomain>\r
          <urn1:categorization>vko</urn1:categorization>\r
       </urn1:FindContent>\r

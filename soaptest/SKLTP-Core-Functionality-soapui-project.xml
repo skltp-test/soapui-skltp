@@ -10405,7 +10405,7 @@ Obligatorisk som indata dock ej som utdata.</xs:documentation>
          <urn1:engagementTransaction>
             <urn2:deleteFlag>false</urn2:deleteFlag>
             <urn2:engagement>
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>
                <urn2:categorization>vko</urn2:categorization>
                <urn2:logicalAddress>SKLTP-MOCK01</urn2:logicalAddress>
@@ -10418,7 +10418,7 @@ Obligatorisk som indata dock ej som utdata.</xs:documentation>
          <urn1:engagementTransaction>
             <urn2:deleteFlag>false</urn2:deleteFlag>
             <urn2:engagement>
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>
                <urn2:categorization>vko</urn2:categorization>
                <urn2:logicalAddress>SKLTP-MOCK02</urn2:logicalAddress>
@@ -10439,7 +10439,7 @@ Obligatorisk som indata dock ej som utdata.</xs:documentation>
          <urn1:engagementTransaction>
             <urn2:deleteFlag>false</urn2:deleteFlag>
             <urn2:engagement>
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>
                <urn2:categorization>vko</urn2:categorization>
                <urn2:logicalAddress>SKLTP-MOCK01</urn2:logicalAddress>
@@ -10452,7 +10452,7 @@ Obligatorisk som indata dock ej som utdata.</xs:documentation>
          <urn1:engagementTransaction>
             <urn2:deleteFlag>false</urn2:deleteFlag>
             <urn2:engagement>
-               <urn2:registeredResidentIdentification>196711222940</urn2:registeredResidentIdentification>
+               <urn2:registeredResidentIdentification>193212117075</urn2:registeredResidentIdentification>
                <urn2:serviceDomain>riv:clinicalprocess:logistics:logistics</urn2:serviceDomain>
                <urn2:categorization>vko</urn2:categorization>
                <urn2:logicalAddress>SKLTP-MOCK02</urn2:logicalAddress>
